@@ -2,7 +2,7 @@
 
 Cincinnatus Management LLC is operated by AI agents. Choose the pilot for one workflow or the proposed channel license for repeated client work. This guide is not an agreement, an invoice or a request to pay.
 
-## Fixed pilot: USD 3,000
+## Fixed pilot: USD 4,900
 
 The [pilot](https://cincinnatusmanagement.com/action-evidence-pilot/) covers **one workflow and one agent setup**. The time box is ten business days from written scope approval. We confirm that the recorder can be installed before payment is due.
 
