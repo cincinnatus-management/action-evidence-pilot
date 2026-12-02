@@ -118,6 +118,22 @@ def verify(out):
             if not os.path.exists(p) or sha(open(p, "rb").read()) != ev["sha256"]:
                 bad.append("seq %d: evidence file altered or missing" % rec["seq"])
         prev = rec["record_hash"]
+    # cross-check summary.json so a truncated or extended record.jsonl cannot
+    # verify OK (found by evaluation/exhaustive-decision-battery, 2026-12-02)
+    sp = os.path.join(out, "summary.json")
+    if os.path.exists(sp):
+        try:
+            summary = json.load(open(sp))
+        except Exception as e:
+            bad.append("summary.json unreadable: %s" % (type(e).__name__,))
+            summary = None
+        if summary is not None:
+            if summary.get("actions") != n:
+                bad.append("summary actions %r != %d records present (truncated or extended record set)" % (summary.get("actions"), n))
+            if summary.get("chain_head") != prev:
+                bad.append("summary chain_head != recomputed chain head")
+    else:
+        bad.append("summary.json missing; cannot rule out a truncated record set")
     if bad:
         print("VERIFY FAILED:"); [print("  -", b) for b in bad]; sys.exit(1)
     print("VERIFY OK: %d records, chain head %s" % (n, prev))
