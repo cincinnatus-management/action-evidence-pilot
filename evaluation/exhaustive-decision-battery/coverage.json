@@ -1,0 +1,26 @@
+{
+ "covered_lines_in_allowed": [
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "allowed_function_lines": [
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "complete": true,
+ "missing": []
+}
