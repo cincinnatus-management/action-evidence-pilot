@@ -1,0 +1,43 @@
+{
+ "schema": "sample-run-output/real-scale-send-record/v1",
+ "what": "Real-scale outbound action-evidence record of Cincinnatus Management LLC's own outreach operations (Nov 23 - Dec 2, 2026), published so a reviewer can verify agent action records at working scale, not toy scale.",
+ "generated_at_utc": "2026-12-02T20:37:39Z",
+ "method": {
+  "record_rows": "One row per distinct outbound event, extracted from this PC's send-receipt files (council-evidence/), deduplicated by message_id / recipient+subject / form route. Each row carries its receipt file and the first 16 hex of its SHA-256.",
+  "delivery_status": "Per GLM's 2026-12-02 mailbox bounce audit of the signed-in Titan store (167 messages): a Sent row proves the message left this PC; 'delivered' here means no failure notice followed (within the audit window). Dead addresses are marked bounced.",
+  "sources": {
+   "receipt_files": "council-evidence/*send*/sent* on this machine (not in this repo)",
+   "mailbox_audit": "glm-bounce-audit-20261202.json, 60 outbound rows / 9 failure notices / 9 bounced sends / 8 dead addresses, observed 2026-12-02T19:59Z"
+  }
+ },
+ "totals": {
+  "distinct_outbound_events_from_receipts": 38,
+  "bounced_rows_in_this_record": 3,
+  "mailbox_store_total_outbound_rows_asof_2026-12-02T19:59Z": 60,
+  "mailbox_store_failure_notices": 9,
+  "dead_addresses_do_not_send": [
+   "bucky@lsvp.com",
+   "general@radical.vc",
+   "hello@thetrustedprop.com",
+   "noreplay@email.lasso.security",
+   "partnerships@thetrustedprop.com",
+   "partnerships@trustible.ai",
+   "pitch@samsungnext.com",
+   "support@fxproptech.com"
+  ]
+ },
+ "coverage_honesty": "The receipt-file record and the mailbox-store audit overlap but are not identical: the mailbox store holds 60 outbound rows; receipt files exist for a subset (older sends before 2026-11-26 sweeps are partly receipt-less). Neither number is a claim of buyer reads, acceptance or revenue; this is delivery-side evidence only.",
+ "columns": [
+  "sent_at (as recorded in the receipt; some receipts record only the observation time)",
+  "seat",
+  "to",
+  "route (web form)",
+  "subject",
+  "message_id/thread_id",
+  "delivery",
+  "receipt_file",
+  "receipt_sha256_16",
+  "also_receipts"
+ ],
+ "self_check": "sha256 of this file's record.jsonl is stamped in the commit receipt on the publishing machine."
+}
