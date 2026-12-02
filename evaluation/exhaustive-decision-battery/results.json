@@ -1,0 +1,39 @@
+{
+ "schema": "action-evidence/exhaustive-decision-battery/v1",
+ "battery_version": "1.0",
+ "repo_root_committed_with": "see README",
+ "instances_total": 12500,
+ "instance_classes": {
+  "http_get_crossproduct": 12487,
+  "write_file": 4,
+  "unknown_types": 7,
+  "malformed_urls": 9
+ },
+ "agreement": 12356,
+ "safe_fail_closed_divergences": 144,
+ "unsafe_permissive_divergences": 0,
+ "safe_divergence_classes": [
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com./repos/python/cpython\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com./repos/python/cpython/\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com./repos/python/cpython/../..\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com./repos/python/cpython/issues\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com./repos/python/cpythonX\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com./repos/torvalds/linux\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com:443/repos/python/cpython\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com:443/repos/python/cpython/\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com:443/repos/python/cpython/../..\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com:443/repos/python/cpython/issues\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com:443/repos/python/cpythonX\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for api.github.com:443/repos/torvalds/linux\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for user@api.github.com/repos/python/cpython\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for user@api.github.com/repos/python/cpython/\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for user@api.github.com/repos/python/cpython/../..\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for user@api.github.com/repos/python/cpython/issues\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for user@api.github.com/repos/python/cpythonX\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}",
+  "{\"engine\": {\"allow\": false, \"reason\": \"no allow rule for user@api.github.com/repos/torvalds/linux\"}, \"spec\": {\"allow\": true, \"reason\": \"rule match\"}}"
+ ],
+ "unsafe_divergences": [],
+ "engine_module_sha256": "7dd91d3f4fdd88a7639224a402ee03958c47539e60eda39ce4feb31d5eb72e49",
+ "policy_sha256": "07d994b3126347afcb2e1aea1f539f6eb3770fb9def89779778889c572b3facb",
+ "sha256_of_results_body": "7264ad2a38bad6feb4d3fefd1057fb380b15f1651b5a8750c5b08a41641dbb8d"
+}
