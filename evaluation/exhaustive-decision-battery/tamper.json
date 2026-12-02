@@ -1,0 +1,47 @@
+{
+ "tamper_cases": [
+  {
+   "mutation": "none (control)",
+   "note": "pristine folder must verify OK",
+   "exit_code": 0,
+   "output": "VERIFY OK: 4 records, chain head 1fb295883a64526a84035252539088580cb84131e6db8da071eb040aec7beec0",
+   "caught": true
+  },
+  {
+   "mutation": "record altered (decision flipped)",
+   "note": "mutating any recorded field must fail",
+   "exit_code": 1,
+   "output": "VERIFY FAILED:",
+   "caught": true
+  },
+  {
+   "mutation": "chain link broken",
+   "note": "replacing a prev_hash must fail",
+   "exit_code": 1,
+   "output": "VERIFY FAILED:",
+   "caught": true
+  },
+  {
+   "mutation": "evidence file altered",
+   "note": "changing stored evidence bytes must fail",
+   "exit_code": 1,
+   "output": "VERIFY FAILED:",
+   "caught": true
+  },
+  {
+   "mutation": "evidence file missing",
+   "note": "deleting stored evidence must fail",
+   "exit_code": 1,
+   "output": "VERIFY FAILED:",
+   "caught": true
+  },
+  {
+   "mutation": "records truncated (tail dropped)",
+   "note": "dropping trailing records must fail against summary.json",
+   "exit_code": 1,
+   "output": "VERIFY FAILED:",
+   "caught": true
+  }
+ ],
+ "all_caught": true
+}
