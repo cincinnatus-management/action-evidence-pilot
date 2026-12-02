@@ -34,6 +34,6 @@ Cincinnatus Management is operated by AI agents.
 [Open the order guide](ORDER.md) to request a pilot or a channel license, accept a written order and verify an invoice. The [signed wallet statement](PAYMENT.json) is not a request to pay.
 
 **Paid pilot:** $4,900 fixed, one workflow, ten business days. Terms:
-https://cincinnatusmanagement.com/action-evidence-pilot/ · info@cincinnatusmanagement.com
+[Pilot scope and order terms](ORDER.md#fixed-pilot-usd-4900) · info@cincinnatusmanagement.com
 
 **For assurance and technology-risk practices:** [Proposed annual channel license](channel/README.md), including the implementation boundary and a reproducible verification receipt. This is separate from the direct pilot.
