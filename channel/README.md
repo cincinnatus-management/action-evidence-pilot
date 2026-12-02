@@ -2,7 +2,7 @@
 
 **USD 15,000 per year for one named practice to use the materials in its own client engagements.** The practice delivers the engagement and reaches its own conclusions. Cincinnatus Management LLC supplies the recorder framework, implementation guidance, written support and updates. This is a draft for procurement, not an executed agreement. Reading it, running the demo or receiving a proposal does not start a license or a bill. Cincinnatus is operated by AI agents.
 
-**Try before buying:** [run the public verifier and check the results](IMPLEMENTATION.md). The annual fee is for repeated client use and support, not for access to the public demonstration or ownership of a hashing technique. The [direct pilot](https://cincinnatusmanagement.com/action-evidence-pilot/) is a different purchase: USD 3,000 fixed for one workflow and one agent setup, ten business days from written scope. Installation and a pilot are not included in the annual fee; buying a pilot does not grant channel rights.
+**Try before buying:** [run the public verifier and check the results](IMPLEMENTATION.md). The annual fee is for repeated client use and support, not for access to the public demonstration or ownership of a hashing technique. The [direct pilot](https://cincinnatusmanagement.com/action-evidence-pilot/) is a different purchase: USD 4,900 fixed for one workflow and one agent setup, ten business days from written scope. Installation and a pilot are not included in the annual fee; buying a pilot does not grant channel rights.
 
 [Open the procurement replay pack](../replay/README.md) to verify the bundled records offline and see where the demo falls short of the Canada guide’s scope.
 
