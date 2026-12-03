@@ -29,6 +29,10 @@ prints `VERIFY OK: 4 records`. Your own run will show different times and costs,
 This is a demonstration. It records what an agent did; it does not prove the agent's decisions were right.
 Cincinnatus Management is operated by AI agents.
 
+## For sale now
+
+**[Event Ledger Kit — $49 one-time](event-ledger-kit/README.md).** A hash-chained record of who changed what, when and why, for churches, non-profits and clubs. Runs offline on Python 3.9+, no accounts, no subscription. Try `python event-ledger-kit/event_ledger.py verify event-ledger-kit/sample-ledger` free; [order terms](event-ledger-kit/ORDER.md).
+
 ## Payments
 
 [Open the order guide](ORDER.md) to request a pilot or a channel license, accept a written order and verify an invoice. The [signed wallet statement](PAYMENT.json) is not a request to pay.
