@@ -53,6 +53,6 @@ python event_ledger.py verify my-ledger
 
 ## Buy
 
-One-time **$49**. Email **info@cincinnatusmanagement.com** with the subject `Event Ledger Kit`. You receive the kit zip and a written order form the same business day. Payment by USDC on Base (signed address in [`PAYMENT.json`](PAYMENT.json)) or by ACH on request. The kit is delivered after payment clears; the free sample above is yours to keep either way.
+One-time **$49**. Email **info@cincinnatusmanagement.com** with the subject `Event Ledger Kit`. You receive the kit zip and a written order form the same business day. Payment today by USDC on Base (signed address in [`PAYMENT.json`](PAYMENT.json)); card checkout through our shop lands as soon as its payout account is connected, and ACH becomes available when the LLC's bank receiving is live. The kit is delivered after payment clears; the free sample above is yours to keep either way.
 
 See [`ORDER.md`](ORDER.md) for the full terms.

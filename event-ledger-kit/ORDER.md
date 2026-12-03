@@ -23,7 +23,7 @@ The kit produces a **hash-chained record** of entries. Verification proves the f
 2. We reply the same business day with the kit zip attached and a one-page order form naming the licensed entity.
 3. **Pay USD 49** by one of:
    - **USDC on Base** to the address in [`PAYMENT.json`](../PAYMENT.json). Verify the signed statement first with the published checker: `python scripts/verify_payment_key.py PAYMENT.json` from the repository root (requires `eth-keys`). Require `VERIFY OK` and an exact match to the address on your order form. Send the transaction hash to info@cincinnatusmanagement.com.
-   - **ACH credit** on request: ask in the order email and we send the LLC bank details with the order form.
+   - **ACH credit**: not available yet — the LLC's bank receiving is not live. USDC on Base is the only rail today; a card checkout via our Ko-fi shop lands as soon as its payout account is connected. Ask in the order email if you need ACH and we will confirm in writing before you pay.
 4. On confirmation of payment we send the **delivery receipt** with the license name, date and chain head of the delivered sample. The free sample above stays yours regardless.
 
 ## Before you pay
