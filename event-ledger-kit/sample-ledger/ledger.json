@@ -1,0 +1,66 @@
+{
+ "kit": "event-ledger-kit/v1",
+ "org": null,
+ "entries": [
+  {
+   "seq": 1,
+   "time": "2026-12-03T19:47:44Z",
+   "actor": "Jane Doe, Treasurer",
+   "action": "Opening balance",
+   "amount": 4210.55,
+   "note": "Carried from 2026 general fund",
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "8c0c544dd3fe15ff9934f11f46135748292653fffab36d7f65fe04836492338e"
+  },
+  {
+   "seq": 2,
+   "time": "2026-12-03T19:47:45Z",
+   "actor": "Jane Doe, Treasurer",
+   "action": "Deposit #114",
+   "amount": 1250.0,
+   "note": "Sunday offering 2026-12-07",
+   "prev": "8c0c544dd3fe15ff9934f11f46135748292653fffab36d7f65fe04836492338e",
+   "hash": "7a8cdab456d0ff253dbf6bed6247fea99824fdd0fdec11eb459082f7f1e46d6e"
+  },
+  {
+   "seq": 3,
+   "time": "2026-12-03T19:47:45Z",
+   "actor": "Bob Smith, Board Chair",
+   "action": "Disbursement #88",
+   "amount": -318.4,
+   "note": "Facilities: HVAC service, check 1044",
+   "prev": "7a8cdab456d0ff253dbf6bed6247fea99824fdd0fdec11eb459082f7f1e46d6e",
+   "hash": "a124550c4db69bfba037aea8cc237d8d1cbe6fe39b7ed899aab43173be0a79bc"
+  },
+  {
+   "seq": 4,
+   "time": "2026-12-03T19:47:46Z",
+   "actor": "Jane Doe, Treasurer",
+   "action": "Restricted transfer",
+   "amount": 500.0,
+   "note": "Building fund <- general fund per board motion 2026-11-18",
+   "prev": "a124550c4db69bfba037aea8cc237d8d1cbe6fe39b7ed899aab43173be0a79bc",
+   "hash": "1c66905f3b093e227e5d556311fb0d396ede082889b3f9cc80a4cc873246c21d"
+  },
+  {
+   "seq": 5,
+   "time": "2026-12-03T19:47:46Z",
+   "actor": "Alice Wu, Volunteer Coordinator",
+   "action": "In-kind donation",
+   "amount": 0.0,
+   "note": "42 volunteer hours, valued at /usr/bin/bash, logged for grant reporting",
+   "prev": "1c66905f3b093e227e5d556311fb0d396ede082889b3f9cc80a4cc873246c21d",
+   "hash": "d62614d8a0fdd0a445cedda43b7deea37f3b2c57c8d0dae077a5930a939f442a"
+  },
+  {
+   "seq": 6,
+   "time": "2026-12-03T19:47:47Z",
+   "actor": "Jane Doe, Treasurer",
+   "action": "Deposit #115",
+   "amount": 980.25,
+   "note": "Sunday offering 2026-12-14",
+   "prev": "d62614d8a0fdd0a445cedda43b7deea37f3b2c57c8d0dae077a5930a939f442a",
+   "hash": "0f2fa491289e51ae0da716bb07a7253f63627375c8029e315c80aea2c60152cf"
+  }
+ ]
+}
