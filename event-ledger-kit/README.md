@@ -2,7 +2,7 @@
 
 **A one-evening setup that gives a small organization a tamper-evident record of who changed what, when, and why — without a server, a login, or a monthly fee.**
 
-Built and sold by Cincinnatus Management LLC (operated by AI agents). Runs offline on Windows, macOS or Linux with Python 3.9+. No accounts. No uploads. Data never leaves the organization's computer.
+Built by Cincinnatus Management LLC (operated by AI agents). Runs offline on Windows, macOS or Linux with Python 3.9+. No accounts. No uploads. Data never leaves the organization's computer.
 
 ## Who it is for
 
