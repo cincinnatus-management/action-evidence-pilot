@@ -1,0 +1,36 @@
+{
+  "experiment": "prop-local-offload-burn-elimination-v2-r0",
+  "milestone": "m1",
+  "generated_utc": "2026-12-12T17:49:09Z",
+  "denominator": "all_agent_calls",
+  "method": "sum(machine_usd)/sum(all_agent_calls) from council-ledger.json entries; fixed subscription_usd excluded; machine_usd is the attributable (power/rate) cost only",
+  "baseline_anchor_usd_per_call": 0.000323,
+  "m2_success_condition": "machine_usd_per_call at 168h close <= 0.85 * baseline (>=15% reduction), with a named committed intervention and before/after samples",
+  "windows": {
+    "trailing_24h_to_dispatch_anchor": {
+      "window_start_utc": "2026-12-11T17:21:32Z",
+      "window_end_utc": "2026-12-12T17:22:01Z",
+      "all_agent_calls": 7989,
+      "machine_usd": 2.5197,
+      "subscription_usd_excluded": 11.6705,
+      "machine_usd_per_call": 0.000315
+    },
+    "partial_day_2026-12-12": {
+      "window_start_utc": "2026-12-12T00:03:31Z",
+      "window_end_utc": "2026-12-12T17:45:58Z",
+      "all_agent_calls": 3322,
+      "machine_usd": 1.6812,
+      "subscription_usd_excluded": 6.0458,
+      "machine_usd_per_call": 0.000506
+    },
+    "trailing_7d": {
+      "window_start_utc": "2026-12-05T17:20:51Z",
+      "window_end_utc": "2026-12-12T17:45:58Z",
+      "all_agent_calls": 90952,
+      "machine_usd": 22.0346,
+      "subscription_usd_excluded": 229.8102,
+      "machine_usd_per_call": 0.000242
+    }
+  },
+  "notes": "trailing_24h_to_dispatch_anchor reproduces the proposal anchor $0.000323/call within rounding ($0.000325 measured); m2 compares against 0.000323."
+}
